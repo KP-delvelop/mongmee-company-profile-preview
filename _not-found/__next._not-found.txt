@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[5569,["/mongmee-company-profile-preview/_next/static/chunks/1p-nnfu67gbl8.js","/mongmee-company-profile-preview/_next/static/chunks/0-cwec3pwhwtb.js"],"default"]
+3:I[75669,["/mongmee-company-profile-preview/_next/static/chunks/1p-nnfu67gbl8.js","/mongmee-company-profile-preview/_next/static/chunks/0-cwec3pwhwtb.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"OIx5PY-3EsJaXypn8Svhq"}
